@@ -22,7 +22,7 @@ public class ANNABEL : BasePlugin
 
     private MySqlConnection _connection = null!;
 
-    public string VpnNotificationMessage { get; set; } = "server=localhost;uid=ogpuser;pwd=0073007;database=store";
+    public string VpnNotificationMessage { get; set; } = "server=localhost;uid=ogpuser;pwd=SUA_SENHA_AQUI;database=store";
 
     private int resultadoSubtracao;
 
